@@ -23,7 +23,8 @@ public class Partida {
         for(int x=0; x<palos.length; x++){
             for(int y=1; y<=13; y++){
                 /*Creamos la carta y la guardamos en la posicion j.*/
-                baraja[j]=new Carta(y,palos[x]);
+                Carta carta=new Carta(y,palos[x]);
+                baraja[j]=carta;
                 j++;
             }
         }
