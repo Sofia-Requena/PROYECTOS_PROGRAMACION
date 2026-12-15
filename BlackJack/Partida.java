@@ -153,7 +153,7 @@ public class Partida {
         /*Vaciamos la mano del jugador y creamos un crupier nuevo sin dinero.*/
         jugador.reiniciaMano();
         Jugador crupier=new Jugador("Crupier", 0);
-        /*Pedimos la apuesta antes de repartir las cartas, segun la indicacion del profesor.*/
+        /*Pedimos la apuesta antes de repartir las cartas*/
         int apuesta;
         do{
             System.out.println("Dinero disponible: "+jugador.getDinero()+" euros");
